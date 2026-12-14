@@ -1,0 +1,79 @@
+@charset "utf-8";
+* {
+  box-sizing: border-box;
+}
+
+/* メニュー共通スタイル */
+.menu {
+  position: relative;
+  list-style: none;
+  display: flex;
+  gap: 3rem;
+  font-size: 1.5rem;
+}
+.menu a {
+  color: rgb(66, 0, 221);
+  padding: .5rem;
+  text-decoration: none;
+  transition: color .4s;
+}
+
+/* メニュー共通スタイル */
+.menu {
+  position: relative;
+  list-style: none;
+  display: flex;
+  gap: 3rem;
+  font-size: 1.5rem;
+}
+.menu a {
+  color: rgb(66, 0, 221);
+  padding: .5rem;
+  text-decoration: none;
+  transition: color .4s;
+}
+.sub-menu {
+  position: absolute;
+  z-index: 2;
+  top: 2.5rem;
+  padding: 0;
+  list-style: none;
+  background: rgb(66, 0, 221);
+  font-size: 1rem;
+}
+.sub-menu a {
+  display: block;
+  padding: 1rem 2rem;
+  color: #fff;
+}
+.sub-menu a:hover {
+  background-color: rgb(221, 25, 107);
+}
+
+/* ホバーで開くドロップダウンメニュー */
+.menu-hover .sub-menu {
+  transition: scale .4s;
+  transform-origin: center top;
+  scale: 1 0;
+}
+.menu-hover li:has(> .sub-menu):hover .sub-menu {
+  scale: 1;
+}
+
+/* クリックで開くドロップダウンメニュー */
+.menu-click .sub-menu { 
+  transition: scale .4s;
+  transform-origin: center top;
+  scale: 1 0;
+}
+.menu-click .sub-menu.active {
+  scale: 1;
+}
+
+/* 基本スタイル */
+body {
+  padding: 1rem;
+}
+h2 {
+  margin: 4rem 0 3rem;
+}
